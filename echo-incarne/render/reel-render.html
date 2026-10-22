@@ -26,7 +26,6 @@
   <div id="stage"></div>
 
 <script src="fit-safe.js"></script>
-<script src="entry-fx.js"></script>
 <script>
 // =============================================================== thèmes & plateformes
 const THEMES = {
@@ -215,7 +214,7 @@ function showSegment(i) {
   const isTitle = displaySeg.role === 'title';
   const page = document.getElementById('page');
   if (!isCta) {
-    page.innerHTML = `<div style="font-family:var(--serif);font-weight:700;font-size:${isTitle?116:84}px;line-height:${isTitle?1.05:1.2};letter-spacing:${isTitle?'-0.01em':'0'};opacity:${isTitle?1:.92};animation:eiRise .8s ease both;white-space:pre-line;">${pivot(displaySeg.text, T.accent)}</div>`;
+    page.innerHTML = `<div style="font-family:var(--serif);font-weight:700;font-size:${isTitle?116:84}px;line-height:${isTitle?1.05:1.2};letter-spacing:${isTitle?'-0.01em':'0'};opacity:${isTitle?1:.92};animation:${i === 0 ? 'none' : 'eiRise .8s ease both'};white-space:pre-line;">${pivot(displaySeg.text, T.accent)}</div>`;
     // Page que le bouton accompagne : celle juste avant le segment cta (2026-10-04).
     window.fitReelSegment(page, page.firstElementChild, (spec.segments[i + 1] || {}).role === 'cta');
   }
@@ -542,7 +541,7 @@ window.playMessageReel = async function() {
 
 window.playReel = async function() {
   const { spec } = CFG;
-  window.playReelEntry(CFG);
+  // 22/10/2026, Cyrille : plus de balayage terracotta à l’entrée (« le texte à l’écran direct, sans fioritures ») ; entry-fx.js reste pour les autres moteurs.
   if (spec.layout === 'message') return window.playMessageReel();
   if (spec.layout === 'confrontation') return window.playConfrontationReel();
   if (spec.layout === 'avantapres') return window.playAvantApres();
