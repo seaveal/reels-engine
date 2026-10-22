@@ -16,6 +16,9 @@ window.playReelEntry = function ({spec, T, Z}) {
     // readable as soon as the wipe passes (2026-10-12: text must reach the screen at once).
     for (const fade of page.getAnimations({subtree: true}))
       if (Number.isFinite(fade.effect.getComputedTiming().endTime)) fade.finish();
+    // 22/10/2026, Cyrille : plus de balayage terracotta, le texte à l’écran direct, sans fioritures.
+    // Le premier écran reste installé d’un coup (fondus terminés ci-dessus) ; plus de volet.
+    return;
     document.getElementById('reelEntryFx')?.remove();
     const content = page.getBoundingClientRect(), bounds = stage.getBoundingClientRect();
     const top = Math.max(Z.top, content.top - bounds.top);
