@@ -115,7 +115,7 @@ export const PageStack = ({ page, safe }) => {
             justifyContent: 'center',
           }}
         >
-          <PageArrow color="#F9E9DB" />
+          <PageArrow color="#FAF8F5" />
         </div>
       )}
     </div>

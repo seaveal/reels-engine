@@ -12,7 +12,7 @@ import { ProfileBadge } from './ProfileBadge.jsx';
 // mot du hook en terracotta, marqué [[ainsi]] (même convention que Reel/Carte).
 //
 // Palette « L'Écho Incarné » (3 voix) : crème papier, encre, terracotta présence.
-const CREME = '#F6F2E9';      // fond papier ancien (charte cover)
+const CREME = '#FAF8F5';      // fond papier ancien (charte cover)
 const ENCRE = '#2B2722';      // encre (titre, signature)
 const TERRA = '#A8432B';      // terracotta « sang séché » — accent unique (token canonique)
 const TAUPE = '#9C8F7E';      // taupe minéral — eyebrow, échos pâles

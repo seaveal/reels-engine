@@ -5,8 +5,8 @@
  */
 
 export const COLORS = {
-  creme:      '#F0E7D6', // crème de papier ancien — porte tout (fond par défaut)
-  cremeDeep:  '#E8DCC7', // crème plus dense (bandes, aplats secondaires)
+  creme:      '#FAF8F5', // crème de papier ancien — porte tout (fond par défaut)
+  cremeDeep:  '#FAF8F5', // crème plus dense (bandes, aplats secondaires)
   taupe:      '#998A79', // taupe minéral — ce qui s'efface, le passé, les échos pâles
   terracotta: '#A8432B', // terracotta profonde presque sang séché — l'UNIQUE présence / le mot qui bascule
   terracottaLight: '#D9714E', // terracotta éclaircie, RÉSERVÉE au texte sur fond sombre/terracotta

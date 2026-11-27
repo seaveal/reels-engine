@@ -29,7 +29,7 @@ Trois voix chromatiques **seulement**, jamais une quatrième :
 
 | rôle | couleur | usage |
 |---|---|---|
-| crème papier ancien | `#F0E7D6` | fond, porte tout |
+| crème papier ancien | `#FAF8F5` | fond, porte tout |
 | taupe minéral | `#998A79` | le passé, les échos pâles, le murmure du haut |
 | terracotta profonde | `#A8432B` | **l'unique présence** : le mot qui bascule, le point de l'écho, le renvoi légende |
 | encre chaude | `#2A211A` | corps du texte serif |

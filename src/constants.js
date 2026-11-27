@@ -9,9 +9,9 @@ export const COLORS = {
   white: '#FFFFFF',
   black: '#000000',
   // CTA « LISEZ LA LÉGENDE » des réels longs : crème/pêche chaud, PAS blanc pur.
-  // Mesuré sur les 3 originaux (palettegen) : RGB ≈ (249,233,219) = #F9E9DB.
+  // Crème unique de la charte (Cyrille, 27/11/2026) : #FAF8F5 (mesuré à l'origine #F9E9DB sur les 3 originaux).
   // Même teinte que la flèche dessinée « → » de bas de page.
-  cream: '#F9E9DB',
+  cream: '#FAF8F5',
   // Format MESSAGE (bulles) — accent terracotta canonique H3C (#A8432B, « L'Écho
   // Incarné », print+écran alignés) pour la bulle ENVOYÉE ; gris sombre pour la REÇUE.
   terracotta: '#A8432B',

@@ -132,7 +132,7 @@ passer par `pivot()`, cf. règle d'or).
 ## 7. Design tokens (couleurs, fonts, dimensions)
 
 ```
-Couleurs (:root)   --creme #F0E7D6 (fond) · --terra #A8432B (accent/terracotta)
+Couleurs (:root)   --creme #FAF8F5 (fond) · --terra #A8432B (accent/terracotta)
                    --taupe #998A79 (labels) · --encre #2A211A (texte) · --encreSoft #4A4036
 Fonts (vendorées)  --serif Cormorant Garamond (hooks) · --sans Archivo (labels)
                    --mono IBM Plex Mono (num/handle/legend)
