@@ -3,11 +3,11 @@
  * page suivante » présent sur toutes les pages des originaux SAUF la dernière).
  *
  * Tracé : une ligne horizontale légèrement ondulée + une pointe ouverte, façon
- * feutre. Couleur par défaut crème #FAF8F5 (même teinte que le CTA). Centrée par
+ * feutre. Couleur par défaut crème #F9E9DB (même teinte que le CTA). Centrée par
  * sa bande parente (PageStack réserve une bande de bas DANS la safe box) : ni la
  * flèche ni le texte ne franchissent SAFE bottom (zone légende/icônes IG basses).
  */
-export const PageArrow = ({ color = '#FAF8F5' }) => (
+export const PageArrow = ({ color = '#F9E9DB' }) => (
   <div
     style={{
       width: '100%',

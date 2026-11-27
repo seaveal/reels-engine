@@ -236,7 +236,7 @@
         "role": {
           "enum": ["heading", "body", "cta"],
           "default": "body",
-          "description": "heading = CAPS + gras (hook). cta = CAPS + gras, couleur crème #FAF8F5 (renvoi légende, centré par défaut). body (défaut) = corps régulier casse d'origine."
+          "description": "heading = CAPS + gras (hook). cta = CAPS + gras, couleur crème #F9E9DB (renvoi légende, centré par défaut). body (défaut) = corps régulier casse d'origine."
         },
         "bold": {
           "type": "boolean",

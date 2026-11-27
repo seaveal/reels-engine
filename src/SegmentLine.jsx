@@ -9,7 +9,7 @@ import { parseInline } from './highlight.js';
  * Couleur / graisse PAR MOT : le texte est parsé par `parseInline` :
  *   [[mot]] -> jaune #FFFF00 ; **mot** -> gras ; combinables [[**mot**]].
  * La graisse effective d'un span = base de la ligne (`bold`) OU gras du span.
- * Le `kind:'cta'` colore la ligne en crème #FAF8F5 (couleur des CTA originaux),
+ * Le `kind:'cta'` colore la ligne en crème #F9E9DB (couleur des CTA originaux),
  * sauf les spans jaunes qui restent jaunes.
  *
  * Casse : title/heading/cta -> uppercase (CAPS, garanti même si JSON déjà capitalisé).

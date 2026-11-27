@@ -9,9 +9,9 @@ export const COLORS = {
   white: '#FFFFFF',
   black: '#000000',
   // CTA « LISEZ LA LÉGENDE » des réels longs : crème/pêche chaud, PAS blanc pur.
-  // Mesuré sur les 3 originaux (palettegen) : RGB ≈ (249,233,219) = #FAF8F5.
+  // Mesuré sur les 3 originaux (palettegen) : RGB ≈ (249,233,219) = #F9E9DB.
   // Même teinte que la flèche dessinée « → » de bas de page.
-  cream: '#FAF8F5',
+  cream: '#F9E9DB',
   // Format MESSAGE (bulles) — accent terracotta canonique H3C (#A8432B, « L'Écho
   // Incarné », print+écran alignés) pour la bulle ENVOYÉE ; gris sombre pour la REÇUE.
   terracotta: '#A8432B',
